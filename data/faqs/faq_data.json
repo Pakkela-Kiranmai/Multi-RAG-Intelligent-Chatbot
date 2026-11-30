@@ -1,0 +1,43 @@
+
+[
+    {
+        "question": "What is Python?",
+        "answer": "Python is a high-level, interpreted, general-purpose programming language known for its simple syntax and readability."
+    },
+    {
+        "question": "What are the advantages of Python?",
+        "answer": "Python is easy to learn, has simple syntax, supports multiple programming paradigms, and provides many libraries for AI, machine learning, web development, and data science."
+    },
+    {
+        "question": "What is the difference between Python and Java?",
+        "answer": "Python is dynamically typed and emphasizes concise syntax. Java is statically typed and uses a more structured, class-based approach. Both are widely used programming languages."
+    },
+    {
+        "question": "Where can I download Python?",
+        "answer": "You can download Python from the official website: https://www.python.org/downloads/."
+    },
+    {
+        "question": "What is Python used for?",
+        "answer": "Python is used for artificial intelligence, machine learning, data science, automation, web development, scripting, and application development."
+    },
+    {
+        "question": "Is Python easy for beginners?",
+        "answer": "Yes. Python is beginner-friendly because it has readable syntax and a large community with many learning resources."
+    },
+    {
+        "question": "What is pip in Python?",
+        "answer": "pip is Python's package installer. It allows developers to install and manage external Python libraries."
+    },
+    {
+        "question": "What is a Python library?",
+        "answer": "A Python library is a collection of reusable code that provides functions and tools for specific tasks."
+    },
+    {
+        "question": "What is object-oriented programming?",
+        "answer": "Object-oriented programming is a programming approach based on classes and objects. It supports concepts such as inheritance, encapsulation, polymorphism, and abstraction."
+    },
+    {
+        "question": "What is machine learning?",
+        "answer": "Machine learning is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions or decisions."
+    }
+]
